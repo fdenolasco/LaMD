@@ -34,7 +34,10 @@ $$
 $$
 
 <p align="center">
-  <img src="figures/lamd.png" alt="LaMD overview" width="80%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/lamd_dark.png">
+    <img src="figures/lamd.png" alt="LaMD overview" width="80%">
+  </picture>
 </p>
 
 ## Key Research Objectives
