@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+data/
+
+# Virtual envs
+env
+.venv/
+
+# Notebook
+src/lamd/LaMD_peak_aware.ipynb

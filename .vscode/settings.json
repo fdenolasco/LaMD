@@ -1,0 +1,10 @@
+{
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#003816",
+        "titleBar.activeForeground": "#FFFFFF",
+        "titleBar.inactiveBackground": "#0f3119ce",
+        "titleBar.inactiveForeground": "#FFFFFF99"
+    },
+    "python.analysis.autoImportCompletions": true
+}
+

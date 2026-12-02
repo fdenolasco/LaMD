@@ -1,0 +1,20 @@
+{
+  "Name": "dataset_1",
+  "N": 10,
+  "mass": 0.4,
+  "damping": 0.008,   
+  "stiffness": 56.7,
+  "ndof": 8,
+  "distance":1,
+  "excitation_type": "white",
+  "exc_position": 8,
+  "duration": 100,
+  "dt": 0.0001,
+  "amplitude": 2,
+  "frequency": 5,
+  "f1":0,
+  "f2":10,
+  "x0": null,
+  "v0": null,
+  "prob_secondary_connections":0
+}
