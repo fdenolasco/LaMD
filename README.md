@@ -33,6 +33,10 @@ $$
 \mathbf{Y_e}(s) = \Phi_e \hat{f}(\mathbf{p},s)
 $$
 
+<p align="center">
+  <img src="figures/lamd.png" alt="LaMD overview" width="80%">
+</p>
+
 ## Key Research Objectives
 - VS formulation in the frequency domain
 - Analysis of 8-DOF system based on 2 measured locations
