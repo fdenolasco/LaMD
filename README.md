@@ -48,7 +48,7 @@ $$
 
 ## Technical Requirements
 - Python >= 3.12
-- Poetry for dependency management
+- Poetry > 2.0 for dependency management
 
 ## Dependencies
 - python = ">=3.12"
